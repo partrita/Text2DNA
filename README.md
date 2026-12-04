@@ -1,5 +1,8 @@
 # Text2DNA 
 
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![License](https://img.shields.io/github/license/partrita/Text2DNA.svg)](https://github.com/partrita/Text2DNA/blob/main/LICENSE)
+
 English to DNA sequence converter. Like [DNA Writer](https://earthsciweb.org/js/bio/dna-writer/)
 
 ## 📄 개요
